@@ -56,7 +56,7 @@ __Comparisons between Semi-implicit solver vs ODE113 (MATLAB explicit solver)__
 
 
 
-## Publications
+## Publications 📑
 
 This code with the implicit solver (__Plate_FEM_implicit_0__) was employed as a structure solver for the following publication(s):
 
@@ -113,7 +113,7 @@ https://doi.org/10.1016/j.jsv.2020.115359
 
 </details>
 
-## Preparation before analysis
+## Preparation before analysis 🧐
 
 <details><summary><b>Show instructions</b></summary>
 
@@ -184,7 +184,7 @@ Results (figures and movie) plotted by [Step 4] are in "./save" directory.
 </details>
 
 
-## Parameters
+## Parameters ⚙️
 
 <details><summary><b>Show instructions</b></summary>
 
@@ -254,7 +254,7 @@ where index in vector shows the node index around a plate element to apply bound
 </details>
 
 
-## Gallery
+## Gallery 📷
 
 * Young's modulus: $1.0 \times 10^5 \ \rm{Pa}$
 * density: $7810 \ \rm{kg/m^3}$
@@ -281,13 +281,13 @@ Deformed shape of the pendulum by the preceding report (Model I, $8^2$ elements,
 
 Time series of energy of the falling plate.
 
-## Demonstration movie
+## Demonstration movie 🎥
 
 [![](https://img.youtube.com/vi/FohSLgNJ3vY/0.jpg)](https://www.youtube.com/watch?v=FohSLgNJ3vY)
 
 
 
-## Stargazers over time
+## Stargazers over time 📈
 [![Stargazers over time](https://starchart.cc/KRproject-tech/MATLAB_ANCF_shell.svg?variant=adaptive)](https://starchart.cc/KRproject-tech/MATLAB_ANCF_shell)
 
 ## License
