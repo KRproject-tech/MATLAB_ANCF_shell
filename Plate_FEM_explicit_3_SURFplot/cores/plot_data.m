@@ -60,12 +60,12 @@ i_ax = i_ax + 1;
 %% [1] Plotting the nodes
 
 h_fig(2) = figure(2);
-set( h_fig(2), 'Position', [700 100 1200 800], 'render', 'zbuffer')
+set( h_fig(2), 'Position', [700 100 1200 1000], 'render', 'zbuffer')
 h_ax(i_ax) = axes( 'Parent', h_fig(2), 'FontSize', 15);
 
 
-Aimg = imread('a.jpg');
-
+% Aimg = imread('a.jpg');
+Aimg = imread('b.jpg');
 
 h_txt(1) = text( 0, Width, 0, [ 'Time = ', num2str( 0, '%0.3f'), ' [s]'],...
                 'FontSize', 12, 'FontName', 'Times New Roman', 'BackgroundColor', 'g', 'Parent', h_ax(i_ax));
@@ -83,11 +83,11 @@ Z = reshape( r_vec(3:3:end).', Ny+1, []).';
 h_plot(1) = surf( X, Y, Z, Aimg, 'Parent', h_ax(i_ax), 'FaceColor', 'texturemap', 'LineStyle', ':');
 % light
 % lighting gouraud 
-view( h_ax(i_ax), [1 2 1])
+view( h_ax(i_ax), [1 1 1])
 axis( h_ax(i_ax), 'equal')
 grid( h_ax(i_ax), 'on')
-xlim( h_ax(i_ax), [-Length 2*Length])
-ylim( h_ax(i_ax), [-Width 2*Width])
+xlim( h_ax(i_ax), [-Length Length])
+ylim( h_ax(i_ax), [-1.2*Width 1.2*Width])
 zlim( h_ax(i_ax), [-3*Length 0])
 xlabel( h_ax(i_ax), '{\itX} position [m]', 'FontName', 'Times New Roman', 'FontSize', 15)
 ylabel( h_ax(i_ax), '{\itY} position [m]', 'FontName', 'Times New Roman', 'FontSize', 15)
