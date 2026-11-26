@@ -24,6 +24,21 @@ Nonlinear plate dynamics analysis based on FEM shell element with Absolute Nodal
 </a>
 <p>
 
+## Table of Contents
+
+- [Directory](#directory)
+- [Publications 📑](#publications-)
+- [Preparation before analysis 🧐](#preparation-before-analysis-)
+- [Parameters ⚙️](#parameters-%EF%B8%8F)
+- [Gallery 📷](#gallery-)
+- [Demonstration movie 🎥](#demonstration-movie-)
+- [Stargazers over time 📈](#stargazers-over-time-)
+- [License](#license)
+- [Contributing](#contributing)
+  - [References](#references)
+
+
+
 ## Directory    
 
 <details><summary><b>Show Directories</b></summary>
