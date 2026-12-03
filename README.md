@@ -277,24 +277,12 @@ where index in vector shows the node index around a plate element to apply bound
 * Length, width: $0.3 \ \rm{m}$
 * Thickness: $0.01 \ \rm{m}$
 
+| This code ($8^2$ elements) | This code ($12^2$ elements) |
+| :---: | :---: |
+| ![untitled](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/079c1aec-ef70-4440-af5c-2affb104febc) | ![untitled2](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/ab0a9812-acdd-4bea-ac7a-89cbdee85bd7) |
+| **Preceding report (Model I, $8^2$ elements, interpolated) [^2]** | **Time series of energy of the falling plate** |
+| ![reduced_model](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/8f979d19-6967-448a-b42d-4a88274c69cc) | ![Energy](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/cd48ac06-6227-4abd-995d-d78d7a8085dd) |
 
-![untitled](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/079c1aec-ef70-4440-af5c-2affb104febc)
-
-Deformed shape of the pendulum by this code ($8^2$ elements).
-
-![untitled2](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/ab0a9812-acdd-4bea-ac7a-89cbdee85bd7)
-
-Deformed shape of the pendulum by this code ($12^2$ elements).
-
-
-![reduced_model](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/8f979d19-6967-448a-b42d-4a88274c69cc)
-
-Deformed shape of the pendulum by the preceding report (Model I, $8^2$ elements, interpolated) [^2].
-
-
-![Energy](https://github.com/KRproject-tech/MATLAB_ANCF_shell/assets/114337358/cd48ac06-6227-4abd-995d-d78d7a8085dd)
-
-Time series of energy of the falling plate.
 
 ## Demonstration movie 🎥
 
